@@ -1,4 +1,4 @@
-# KKY Digital Twin – Kallady, Kankeyanodai, Kattankudy, Arayampathy flood impact (V4)
+# KKY Digital Twin – Kallady, Kattankudy, Arayampathy flood simulator (V6)
 
 Interactive 3D flood-impact viewer for the south shore of Batticaloa lagoon, Sri Lanka.
 The page is encrypted (AES-256, in the browser); a username and password are needed to open it.
